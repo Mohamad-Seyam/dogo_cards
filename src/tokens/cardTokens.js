@@ -128,6 +128,5 @@ export const getCircularBorderGradient = () => ({
   position: "relative",
   borderRadius: "50%",
   padding: cardTokens.border.thickness,
-  WebkitMask: "linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0)",
   WebkitMaskComposite: "xor", 
 });
